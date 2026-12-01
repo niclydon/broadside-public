@@ -18,7 +18,7 @@
     "@tiptap/extension-link": "^3.32.1",
     "@tiptap/extension-placeholder": "^3.32.1",
     "@tiptap/react": "^3.32.1",
-    "@tiptap/starter-kit": "^3.32.1",
+    "@tiptap/starter-kit": "^3.35.1",
     "date-fns": "^4.1.0",
     "image-size": "^2.0.3",
     "langfuse": "^3.38.20",
