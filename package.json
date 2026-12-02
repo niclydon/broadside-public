@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start -p 7720",
     "lint": "eslint .",
+    "test": "node --import tsx --test tests/*.test.ts",
     "typecheck": "tsc --noEmit",
     "migrate": "tsx scripts/migrate.ts"
   },

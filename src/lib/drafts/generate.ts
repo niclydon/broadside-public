@@ -117,7 +117,7 @@ async function callProvider(
       { role: 'system', content: systemPrompt },
       { role: 'user', content: userMessage },
     ],
-    modelParameters: { temperature: provider === 'anthropic' ? 0.7 : provider === 'deepseek' ? 0.9 : 0.85 },
+    modelParameters: provider === 'anthropic' ? {} : { temperature: provider === 'deepseek' ? 0.9 : 0.85 },
   });
 
   try {
@@ -157,7 +157,6 @@ async function _callProviderInner(
         userMessage,
         toolName: DRAFT_TOOL_NAME,
         toolInputSchema: DRAFT_TOOL_SCHEMA,
-        temperature: 0.7,
         maxTokens: 6000,
       });
       return {
