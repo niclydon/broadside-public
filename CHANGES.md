@@ -7,6 +7,13 @@
 - Add an offline SDK request regression test covering the supported payload,
   cached system prompt, forced tool choice, and structured result parsing.
 
+## 2026-12-02 dependency repair (public cut 0.5.17)
+
+- Upgrade the complete Tiptap family to 3.35.1 so its exact core and pm peer
+  requirements resolve together during clean installs.
+- Group future Tiptap version updates in Dependabot to keep the editor's
+  React binding, starter kit, and extensions on compatible versions.
+
 ## 2026-11-19 dependency repair (public cut 0.5.16)
 
 - Align every Tiptap package (React, starter kit, extensions, core, pm) at
