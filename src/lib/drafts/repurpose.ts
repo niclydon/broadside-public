@@ -99,7 +99,6 @@ ${targetInstructions}`;
     userMessage,
     toolName: REPURPOSE_TOOL_NAME,
     toolInputSchema: REPURPOSE_TOOL_SCHEMA,
-    temperature: 0.6,
     maxTokens: 4000,
   });
 

@@ -151,7 +151,6 @@ ${targetInstructions}`;
     userMessage,
     toolName: REGEN_TOOL_NAME,
     toolInputSchema: REGEN_TOOL_SCHEMA,
-    temperature: 0.6,
     maxTokens: 4000,
   });
 
@@ -319,7 +318,7 @@ ${targetInstructions}`;
       case 'anthropic': {
         const r = await callOpusWithTool<ParsedResult>({
           systemPrompt, userMessage, toolName: REFRESH_TOOL_NAME,
-          toolInputSchema: REFRESH_TOOL_SCHEMA, temperature: 0.6, maxTokens: 6000,
+          toolInputSchema: REFRESH_TOOL_SCHEMA, maxTokens: 6000,
         });
         parsed = r.parsed; cost_usd = r.cost_usd; model = ANTHROPIC_MODEL;
         break;

@@ -265,7 +265,7 @@ async function _callProviderInner<T>(
     case 'anthropic': {
       const r = await callOpusWithTool<T>({
         systemPrompt, userMessage, toolName, toolInputSchema: toolSchema,
-        temperature: 0.5, maxTokens,
+        maxTokens,
       });
       return { parsed: r.parsed, cost_usd: r.cost_usd, model: ANTHROPIC_MODEL, tokens: { input: r.usage.input_tokens, output: r.usage.output_tokens } };
     }

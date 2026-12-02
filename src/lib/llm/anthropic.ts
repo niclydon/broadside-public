@@ -64,7 +64,6 @@ export async function callOpusWithTool<T>(opts: {
   toolName: string;
   // biome-ignore lint/suspicious/noExplicitAny: JSON Schema is unconstrained
   toolInputSchema: any;
-  temperature?: number;
   maxTokens?: number;
 }): Promise<ToolCallResult<T>> {
   const {
@@ -72,18 +71,16 @@ export async function callOpusWithTool<T>(opts: {
     userMessage,
     toolName,
     toolInputSchema,
-    temperature = 0.7,
     maxTokens = 4000,
   } = opts;
 
   const stop = logger.time(`opus(${toolName})`);
   try {
     const res = await withLangfuseGeneration(
-      { name: `broadside-public.${toolName}`, provider: 'anthropic', model: DRAFTING_MODEL, systemPrompt, userMessage, temperature, maxTokens },
+      { name: `broadside-public.${toolName}`, provider: 'anthropic', model: DRAFTING_MODEL, systemPrompt, userMessage, maxTokens },
       () => getClient().messages.create({
         model: DRAFTING_MODEL,
         max_tokens: maxTokens,
-        temperature,
         system: [
           {
             type: 'text',
