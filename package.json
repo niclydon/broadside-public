@@ -37,7 +37,7 @@
     "@tailwindcss/postcss": "^4.0.0",
     "@types/node": "^26.6.11",
     "@types/pg": "^8.15.0",
-    "@types/react": "^19.0.7",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.3",
     "@types/turndown": "^5.0.6",
     "eslint": "^10.16.0",
